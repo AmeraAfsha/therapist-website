@@ -371,9 +371,7 @@ export default function Home() {
 
         {/* Hero Content */}
         <div style={{ position: "relative", zIndex: 2, padding: "0 48px 0 80px", maxWidth: 800 }}>
-          <span className="hero-anim" style={{ display: "block", fontSize: "0.72rem", letterSpacing: "0.22em", textTransform: "uppercase", color: "var(--clay)", marginBottom: 24 }}>
-            Therapy for Anxiety, Trauma & Burnout · Santa Monica, CA
-          </span>
+          
           <h1
             className="hero-anim-2 serif"
             style={{ fontSize: "clamp(3rem, 6vw, 5.5rem)", fontWeight: 300, lineHeight: 1.1, color: "#fff", marginBottom: 28 }}
